@@ -1,9 +1,9 @@
 {
-  "version": "3.6.3",
-  "version_code": 363,
+  "version": "3.6.4",
+  "version_code": 364,
   "release_date": "2026-12-05",
-  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/music-3.6.3.apk",
-  "sha256": "68a551309ce652d68fd9bfedf0cfc2de20b11aea587f4023da8ab3b1d9b9f6d6",
+  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/music-3.6.4.apk",
+  "sha256": "94cd1e174af68139843535464e4e58cf8247d97f6f1d60b5e0192803c9ba0833",
   "force_update": false,
   "macs_url": "https://raw.githubusercontent.com/trunghieu1604/trunghieu1604/refs/heads/main/macs.json"
 }
