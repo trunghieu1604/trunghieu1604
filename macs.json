@@ -1,44 +1,14 @@
 {
   "allowed_macs": [
-    {
-      "mac": "98:BB:99:37:ED:C7",
-      "name": "Trung Hiếu"
-    },
-    {
-      "mac": "98:BB:99:37:10:4B",
-      "name": "Trung Hiếu"
-    },
-    {
-      "mac": "FC:7C:02:57:23:41",
-      "name": "Tiến"
-    },
-    {
-      "mac": "FC:7C:02:57:FD:51",
-      "name": "Tiến"
-    },
-    {
-      "mac": "98:BB:99:37:EA:6B",
-      "name": "Nguyễn Văn Lượng"
-    },
-    {
-      "mac": "FC:7C:02:BD:91:FB",
-      "name": "Nguyễn Văn Lượng"
-    },
-    {
-      "mac": "FC:7C:02:C7:93:9B",
-      "name": "Vũ Hoàng Phước"
-    },
-    {
-      "mac": "FC:7C:02:A0:72:83",
-      "name": "Vũ Đình Thắng"
-    },    
-    {
-      "mac": "FC:7C:02:57:00:15",
-      "name": "Vũ Đình Thắng"
-    },
-    {
-      "mac": "FC:7C:02:A0:73:17",
-      "name": "Vũ Đình Thắng"
-    }
+    {"mac": "98BB9937EDC7", "name": "Trung Hiếu"},
+    {"mac": "98BB9937104B", "name": "Trung Hiếu"},
+    {"mac": "FC7C02572341", "name": "Tiến"},
+    {"mac": "FC7C0257FD51", "name": "Tiến"},
+    {"mac": "98BB9937EA6B", "name": "Nguyễn Văn Lượng"},
+    {"mac": "FC7C02BD91FB", "name": "Nguyễn Văn Lượng"},
+    {"mac": "FC7C02C7939B", "name": "Vũ Hoàng Phước"},
+    {"mac": "FC7C02A07283", "name": "Vũ Đình Thắng"},
+    {"mac": "FC7C02570015", "name": "Vũ Đình Thắng"},
+    {"mac": "FC7C02A07317", "name": "Vũ Đình Thắng"}
   ]
 }
