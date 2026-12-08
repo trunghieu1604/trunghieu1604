@@ -1,9 +1,9 @@
 {
-  "version": "3.7.1",
-  "version_code": 371,
+  "version": "3.7.2",
+  "version_code": 372,
   "release_date": "2026-12-08",
-  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/music-3.7.1.apk",
-  "sha256": "a837dc476a345300bb24fc9f2d50cb0b17011235ebe037bbd4590a5657fd2211",
+  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/music-3.7.2.apk",
+  "sha256": "",
   "force_update": false,
   "macs_url": "https://raw.githubusercontent.com/trunghieu1604/trunghieu1604/refs/heads/main/macs.json"
 }
