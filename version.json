@@ -6,4 +6,12 @@
   "sha256": "",
   "force_update": false,
   "macs_url": "https://raw.githubusercontent.com/trunghieu1604/trunghieu1604/refs/heads/main/macs.json"
+  "remote_app": {
+  "version": "1.0.1",
+  "version_code": 101,
+  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/remote-1.0.1.apk",
+  "changelog": [
+    ""
+  ]
+}
 }
