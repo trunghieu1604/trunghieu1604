@@ -2,14 +2,14 @@
   "version": "4.0.2",
   "version_code": 402,
   "release_date": "2026-12-18",
-  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/music-4.0.2.apk",
+  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/music.apk",
   "sha256": "bcb28d0d4622d3af6f45cbc3eead0bf73cc60d4f7787793ae38f1b331bc5023b",
   "force_update": false,
   "macs_url": "https://raw.githubusercontent.com/trunghieu1604/trunghieu1604/refs/heads/main/macs.json",
   "remote_app": {
-  "version": "1.4.5",
-  "version_code": 145,
-  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/remote-1.4.5.apk",
+  "version": "1.4.6",
+  "version_code": 146,
+  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/remote.apk",
   "changelog": [
     ""
   ]
