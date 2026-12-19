@@ -1,9 +1,9 @@
 {
-  "version": "4.0.2",
-  "version_code": 402,
-  "release_date": "2026-12-18",
+  "version": "4.0.3",
+  "version_code": 403,
+  "release_date": "2026-12-19",
   "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/musicpro.apk",
-  "sha256": "bcb28d0d4622d3af6f45cbc3eead0bf73cc60d4f7787793ae38f1b331bc5023b",
+  "sha256": "ded5d2b603f2eae88d0fbd4f3eb348d012e5f6355a1fcae434caca3d659255a6",
   "force_update": false,
   "macs_url": "https://raw.githubusercontent.com/trunghieu1604/trunghieu1604/refs/heads/main/macs.json",
   "remote_app": {
