@@ -1,6 +1,6 @@
 {
   "allowed_macs": [
-    {"mac": "98BB9937EDC7", "name": "Trung Hiếu"}, {"mac": "98BB9937104A", "name": "Trung Hiếu"},
+    {"mac": "98BB9937EDC7", "name": "Trung Hiếu"}, {"mac": "98BB9937104B", "name": "Trung Hiếu"},
     {"mac": "FC7C02572341", "name": "Tiến"}, {"mac": "FC7C0257FD51", "name": "Tiến"},
     {"mac": "98BB9937EA6B", "name": "Nguyễn Văn Lượng"}, {"mac": "FC7C02BD91FB", "name": "Nguyễn Văn Lượng"},
     {"mac": "FC7C0256FE99", "name": "Lê Cường"}, {"mac": "FC7C02A0C2EB", "name": "Lê Cường"},
