@@ -3,7 +3,7 @@
   "version_code": 416,
   "release_date": "2026-12-23",
   "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/music.apk",
-  "sha256": "bcb0672937f3c879049147f4a7ba8d8d98a17531111e2d696f3bdd97de4934a1",
+  "sha256": "",
   "force_update": false,
   "macs_url": "https://raw.githubusercontent.com/trunghieu1604/trunghieu1604/refs/heads/main/macs.json",
   "remote_app": {
