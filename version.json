@@ -7,9 +7,9 @@
   "force_update": false,
   "macs_url": "https://raw.githubusercontent.com/trunghieu1604/trunghieu1604/refs/heads/main/macs.json",
   "remote_app": {
-    "version": "1.5.6",
-    "version_code": 156,
-    "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/remote.apk",
+    "version": "1.6",
+    "version_code": 160,
+    "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/remote-1.6.apk",
     "changelog": [
       ""
     ]
