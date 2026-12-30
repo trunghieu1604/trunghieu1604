@@ -1,9 +1,9 @@
 {
-  "version": "4.2.2",
-  "version_code": 422,
+  "version": "4.2.3",
+  "version_code": 423,
   "release_date": "2026-12-30",
-  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/music-4.2.2.apk",
-  "sha256": "6e96154cb209d3f9d97a73ccbea9781d726177dc351c32a30f5de8b415e87cff",
+  "apk_url": "https://github.com/trunghieu1604/r1-sh/releases/download/src/music-4.2.3.apk",
+  "sha256": "",
   "force_update": false,
   "macs_url": "https://raw.githubusercontent.com/trunghieu1604/trunghieu1604/refs/heads/main/macs.json",
   "remote_app": {
