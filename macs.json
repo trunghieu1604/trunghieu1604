@@ -1,6 +1,5 @@
 {
   "allowed_macs": [
-    {"mac": "FC7C0257400D", "name": "Phan Đình An"},
-    {"mac": "FC7C02A0D023", "name": "Cô Changg"},
+    {"mac": "FC7C02A0D023", "name": "Cô Changg"}
   ]
 }
